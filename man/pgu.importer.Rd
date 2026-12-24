@@ -28,7 +28,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.importer-new}{\code{pgu.importer$new()}}
-\item \href{#method-pgu.importer-finalize}{\code{pgu.importer$finalize()}}
 \item \href{#method-pgu.importer-print}{\code{pgu.importer$print()}}
 \item \href{#method-pgu.importer-suffixIsKnown}{\code{pgu.importer$suffixIsKnown()}}
 \item \href{#method-pgu.importer-importData}{\code{pgu.importer$importData()}}
@@ -50,17 +49,6 @@ Creates and returns a new `pgu.importer` object.
 A new `pgu.importer` object.
 (pguIMP::pgu.importer)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.importer-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.importer-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.importer` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.importer$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.importer-print"></a>}}

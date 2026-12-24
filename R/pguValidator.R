@@ -42,7 +42,11 @@ pgu.validator <- R6::R6Class("pgu.validator",
                                .centralMoments_imp = "tbl_df",
                                .centralMoments_delta = "tbl_df",
                                .features = "character",
-                               .seed = "integer"
+                               .seed = "integer",
+
+                               finalize = function(){
+                                 print("Instance of pgu.validator removed from heap")
+                               }
                              ), #private
                              ##################
                              # accessor methods
@@ -106,12 +110,6 @@ pgu.validator <- R6::R6Class("pgu.validator",
                                initialize = function(seed = 42){
                                  self$setSeed <- seed
                                  self$resetValidator()
-                               },
-                               #' @description
-                               #' Clears the heap and
-                               #' indicates that instance of `pgu.validator` is removed from heap.
-                               finalize = function(){
-                                 print("Instance of pgu.validator removed from heap")
                                },
                                ##########################
                                # print instance variables

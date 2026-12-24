@@ -93,7 +93,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.imputation-new}{\code{pgu.imputation$new()}}
-\item \href{#method-pgu.imputation-finalize}{\code{pgu.imputation$finalize()}}
 \item \href{#method-pgu.imputation-print}{\code{pgu.imputation$print()}}
 \item \href{#method-pgu.imputation-gatherImputationSites}{\code{pgu.imputation$gatherImputationSites()}}
 \item \href{#method-pgu.imputation-gatherImputationSiteStatistics}{\code{pgu.imputation$gatherImputationSiteStatistics()}}
@@ -167,17 +166,6 @@ Options are: ""none", "median", "mean", "expValue", "monteCarlo", "knn", "pmm", 
 A new `pgu.imputation` object.
 (pguIMP::pgu.imputation)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.imputation-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.imputation-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.imputation` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.imputation$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.imputation-print"></a>}}

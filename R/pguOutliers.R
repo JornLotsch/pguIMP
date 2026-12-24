@@ -55,7 +55,11 @@ pgu.outliers <- R6::R6Class("pgu.outliers",
                               .nu = "numeric",
                               .k = "integer",
                               .cutoff = "numeric",
-                              .seed = "integer"
+                              .seed = "integer",
+
+                              finalize = function(){
+                                print("Instance of pgu.outliers removed from heap")
+                              } #function
                             ),
                             ##################
                             # accessor methods
@@ -313,13 +317,6 @@ pgu.outliers <- R6::R6Class("pgu.outliers",
                                                             values <- c(NA))
                                 }
                                 self$resetOutliers(data_df)
-                              }, #function
-
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates that instance of `pgu.outliers` is removed from heap.
-                              finalize = function(){
-                                print("Instance of pgu.outliers removed from heap")
                               }, #function
 
                               ##########################

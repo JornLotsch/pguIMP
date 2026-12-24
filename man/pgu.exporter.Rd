@@ -35,7 +35,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.exporter-new}{\code{pgu.exporter$new()}}
-\item \href{#method-pgu.exporter-finalize}{\code{pgu.exporter$finalize()}}
 \item \href{#method-pgu.exporter-print}{\code{pgu.exporter$print()}}
 \item \href{#method-pgu.exporter-extractSuffix}{\code{pgu.exporter$extractSuffix()}}
 \item \href{#method-pgu.exporter-writeDataToExcel}{\code{pgu.exporter$writeDataToExcel()}}
@@ -55,17 +54,6 @@ Creates and returns a new `pgu.exporter` object.
 A new `pgu.exporter` object.
 (pguIMP::pgu.exporter)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.exporter-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.exporter-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates if instance of `pgu.exporter` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.exporter$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.exporter-print"></a>}}

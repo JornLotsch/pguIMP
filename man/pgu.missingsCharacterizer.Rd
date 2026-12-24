@@ -37,7 +37,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.missingsCharacterizer-new}{\code{pgu.missingsCharacterizer$new()}}
-\item \href{#method-pgu.missingsCharacterizer-finalize}{\code{pgu.missingsCharacterizer$finalize()}}
 \item \href{#method-pgu.missingsCharacterizer-print}{\code{pgu.missingsCharacterizer$print()}}
 \item \href{#method-pgu.missingsCharacterizer-reset}{\code{pgu.missingsCharacterizer$reset()}}
 \item \href{#method-pgu.missingsCharacterizer-analyze}{\code{pgu.missingsCharacterizer$analyze()}}
@@ -66,17 +65,6 @@ Creates and returns a new `pgu.missingsCharacterizer` object.
 A new `pgu.missingsCharacterizer` object.
 (pguIMP::pgu.missingsCharacterizer)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.missingsCharacterizer-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.missingsCharacterizer-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates if instance of `pgu.missingsCharacterizer` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.missingsCharacterizer$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.missingsCharacterizer-print"></a>}}

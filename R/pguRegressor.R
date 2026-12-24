@@ -35,7 +35,11 @@ pgu.regressor <- R6::R6Class("pgu.regressor",
                                  .pIntercept = "matrix",
                                  .slope = "matrix",
                                  .pSlope = "matrix",
-                                 .model = "lmRob"
+                                 .model = "lmRob",
+
+                                 finalize = function(){
+                                   print("Instance of pgu.regressor removed from heap")
+                                 }
                                ),
                               ##################
                               # accessor methods
@@ -108,12 +112,6 @@ pgu.regressor <- R6::R6Class("pgu.regressor",
                                                             values <- c(NA))
                                    }
                                    self$resetRegressor(data)
-                                 },
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates if instance of `pgu.regressor` is removed from heap.
-                                 finalize = function(){
-                                   print("Instance of pgu.regressor removed from heap")
                                  },
                                  ##########################
                                  # print instance variables

@@ -38,7 +38,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.normalizer-new}{\code{pgu.normalizer$new()}}
-\item \href{#method-pgu.normalizer-finalize}{\code{pgu.normalizer$finalize()}}
 \item \href{#method-pgu.normalizer-print}{\code{pgu.normalizer$print()}}
 \item \href{#method-pgu.normalizer-detectNormParameter}{\code{pgu.normalizer$detectNormParameter()}}
 \item \href{#method-pgu.normalizer-scale_data}{\code{pgu.normalizer$scale_data()}}
@@ -82,17 +81,6 @@ Creates and returns a new `pgu.normalizer` object.
 A new `pgu.normalizer` object.
 (pguIMP::pgu.normalizer)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.normalizer-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.normalizer-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.normalizer` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.normalizer$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.normalizer-print"></a>}}

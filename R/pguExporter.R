@@ -26,7 +26,11 @@ pgu.exporter <- R6::R6Class("pgu.exporter",
                             private = list(
                               .fileName = "character",
                               .suffix = "factor",
-                              .suffixAlphabet  = "character"
+                              .suffixAlphabet  = "character",
+
+                              finalize = function() {
+                                print("Instance of pgu.exporter removed from heap")
+                              }
                             ),
                             ##################
                             # accessor methods
@@ -63,12 +67,6 @@ pgu.exporter <- R6::R6Class("pgu.exporter",
                               #' (pguIMP::pgu.exporter)
                               initialize = function() {
                                 private$.suffixAlphabet <- c("xlsx")
-                              },
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates if instance of `pgu.exporter` is removed from heap.
-                              finalize = function() {
-                                print("Instance of pgu.exporter removed from heap")
                               },
                               ##########################
                               # print instance variables

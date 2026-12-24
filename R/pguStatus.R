@@ -29,7 +29,11 @@ pgu.status <- R6::R6Class("pgu.status",
                         ####################
                         private = list(
                           .processAlphabet = "character",
-                          .processStatus = "logical"
+                          .processStatus = "logical",
+
+                          finalize = function() {
+                            print("Instance of pgu.status removed from heap")
+                          }
                         ),
                         ##################
                         # accessor methods
@@ -61,12 +65,6 @@ pgu.status <- R6::R6Class("pgu.status",
                           initialize = function() {
                             print("Instance of pgu.status allocated")
                             self$reset()
-                          },
-                          #' @description
-                          #' Clears the heap and
-                          #' indicates if instance of `pgu.status` is removed from heap.
-                          finalize = function() {
-                            print("Instance of pgu.status removed from heap")
                           },
                           ##########################
                           # print instance variables

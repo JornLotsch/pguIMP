@@ -98,7 +98,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.outliers-new}{\code{pgu.outliers$new()}}
-\item \href{#method-pgu.outliers-finalize}{\code{pgu.outliers$finalize()}}
 \item \href{#method-pgu.outliers-print}{\code{pgu.outliers$print()}}
 \item \href{#method-pgu.outliers-resetOutliers}{\code{pgu.outliers$resetOutliers()}}
 \item \href{#method-pgu.outliers-filterFeatures}{\code{pgu.outliers$filterFeatures()}}
@@ -181,17 +180,6 @@ Creates and returns a new `pgu.outliers` object.
 A new `pgu.outliers` object.
 (pguIMP::pgu.outliers)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.outliers-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.outliers-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.outliers` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.outliers$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.outliers-print"></a>}}

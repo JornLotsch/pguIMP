@@ -33,7 +33,11 @@ pgu.missingsCharacterizer <- R6::R6Class("pgu.missingsCharacterizer",
                                          private = list(
                                            .featureAlphabet = "character",
                                            .featureAgent = "factor",
-                                           .missingsCharacteristics_df = "tbl_df"
+                                           .missingsCharacteristics_df = "tbl_df",
+
+                                           finalize = function(){
+                                             print("Instance of pgu.missingsCharacterizer removed from heap")
+                                           }
                                          ), #private
                                          ##################
                                          # accessor methods
@@ -80,12 +84,6 @@ pgu.missingsCharacterizer <- R6::R6Class("pgu.missingsCharacterizer",
                                              self$reset(data_df)
                                            }, #function
 
-                                           #' @description
-                                           #' Clears the heap and
-                                           #' indicates if instance of `pgu.missingsCharacterizer` is removed from heap.
-                                           finalize = function(){
-                                             print("Instance of pgu.missingsCharacterizer removed from heap")
-                                           },
                                            #' @description
                                            #' Prints instance variables of a `pgu.missingsCharacterizer` object.
                                            #' @return

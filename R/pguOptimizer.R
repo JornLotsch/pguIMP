@@ -33,7 +33,11 @@ pgu.optimizer <- R6::R6Class("pgu.optimizer",
                                 .trafoAlphabet = "character",
                                 .mirror = "logical",
                                 .optParameter = "tbl_df",
-                                .optTypes = "tbl_df"
+                                .optTypes = "tbl_df",
+
+                                finalize = function(){
+                                  print("Instance of pgu.optimizer removed from heap")
+                                } #function
                               ),
                               ##################
                               # accessor methods
@@ -102,12 +106,6 @@ pgu.optimizer <- R6::R6Class("pgu.optimizer",
                                                            values <- c(NA))
                                   }#if
                                   self$resetOptimizer(data)
-                                }, #function
-                                #' @description
-                                #' Clears the heap and
-                                #' indicates that instance of `pgu.optimizer` is removed from heap.
-                                finalize = function(){
-                                  print("Instance of pgu.optimizer removed from heap")
                                 }, #function
                                 ##########################
                                 # print instance variables

@@ -25,7 +25,11 @@ pgu.importer <- R6::R6Class("pgu.importer",
                                 # instance variables
                                 ####################
                                 private = list(
-                                  .suffixes = "character"
+                                  .suffixes = "character",
+
+                                  finalize = function(){
+                                    print("Instance of pgu.importer removed from heap")
+                                  } #function
                                 ),
                                 ##################
                                 # accessor methods
@@ -51,12 +55,6 @@ pgu.importer <- R6::R6Class("pgu.importer",
                                     private$.suffixes <- c("xls", "xlsx")
                                   }, #function
 
-                                  #' @description
-                                  #' Clears the heap and
-                                  #' indicates that instance of `pgu.importer` is removed from heap.
-                                  finalize = function(){
-                                    print("Instance of pgu.importer removed from heap")
-                                  }, #function
                                   ##########################
                                   # print instance variables
                                   ##########################

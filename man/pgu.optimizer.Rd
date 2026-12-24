@@ -46,7 +46,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.optimizer-new}{\code{pgu.optimizer$new()}}
-\item \href{#method-pgu.optimizer-finalize}{\code{pgu.optimizer$finalize()}}
 \item \href{#method-pgu.optimizer-print}{\code{pgu.optimizer$print()}}
 \item \href{#method-pgu.optimizer-resetFeatures}{\code{pgu.optimizer$resetFeatures()}}
 \item \href{#method-pgu.optimizer-resetOptParameter}{\code{pgu.optimizer$resetOptParameter()}}
@@ -84,17 +83,6 @@ Creates and returns a new `pgu.optimizer` object.
 A new `pgu.optimizer` object.
 (pguIMP::pgu.optimizer)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.optimizer-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.optimizer-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.optimizer` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.optimizer$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.optimizer-print"></a>}}

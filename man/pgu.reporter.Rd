@@ -31,7 +31,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.reporter-new}{\code{pgu.reporter$new()}}
-\item \href{#method-pgu.reporter-finalize}{\code{pgu.reporter$finalize()}}
 \item \href{#method-pgu.reporter-print}{\code{pgu.reporter$print()}}
 \item \href{#method-pgu.reporter-write_report}{\code{pgu.reporter$write_report()}}
 \item \href{#method-pgu.reporter-clone}{\code{pgu.reporter$clone()}}
@@ -58,17 +57,6 @@ Creates and returns a new `pgu.reporter` object.
 A new `pgu.reporter` object.
 (pguIMP::pgu.report)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.reporter-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.reporter-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.reporter` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.reporter$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.reporter-print"></a>}}

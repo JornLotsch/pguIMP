@@ -38,7 +38,6 @@ the pguIMP analysis routine.
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.status-new}{\code{pgu.status$new()}}
-\item \href{#method-pgu.status-finalize}{\code{pgu.status$finalize()}}
 \item \href{#method-pgu.status-print}{\code{pgu.status$print()}}
 \item \href{#method-pgu.status-reset}{\code{pgu.status$reset()}}
 \item \href{#method-pgu.status-update}{\code{pgu.status$update()}}
@@ -59,17 +58,6 @@ Creates and returns a new `pgu.status`` object.
 A new `pgu.status` object.
 (pguIMP::pgu.status)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.status-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.status-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates if instance of `pgu.status` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.status$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.status-print"></a>}}

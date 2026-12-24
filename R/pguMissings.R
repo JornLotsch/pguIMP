@@ -29,7 +29,11 @@ pgu.missings <- R6::R6Class("pgu.missings",
                               .imputationParameter = "tbl_df",
                               .imputationSites = "tbl_df",
                               .one_hot_df = "tbl_df",
-                              .amv = "ANY"
+                              .amv = "ANY",
+
+                              finalize = function(){
+                                print("Instance of pgu.missings removed from heap")
+                              } #function
                             ),
                             ##################
                             # accessor methods
@@ -78,13 +82,6 @@ pgu.missings <- R6::R6Class("pgu.missings",
                                                             values <- c(NA))
                                 }
                                 self$resetImputationParameter(data_df)
-                              }, #function
-
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates that instance of `pgu.missings` is removed from heap.
-                              finalize = function(){
-                                print("Instance of pgu.missings removed from heap")
                               }, #function
 
                               ##########################

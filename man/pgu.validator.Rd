@@ -48,7 +48,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.validator-new}{\code{pgu.validator$new()}}
-\item \href{#method-pgu.validator-finalize}{\code{pgu.validator$finalize()}}
 \item \href{#method-pgu.validator-print}{\code{pgu.validator$print()}}
 \item \href{#method-pgu.validator-resetValidator}{\code{pgu.validator$resetValidator()}}
 \item \href{#method-pgu.validator-kolmogorowTestFeature}{\code{pgu.validator$kolmogorowTestFeature()}}
@@ -84,17 +83,6 @@ Creates and returns a new `pgu.validator` object.
 A new `pgu.validator` object.
 (pguIMP::pgu.validator)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.validator-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.validator-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.validator` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.validator$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.validator-print"></a>}}

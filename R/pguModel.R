@@ -32,7 +32,11 @@ pgu.model <- R6::R6Class("pgu.model",
                               ####################
                                private = list(
                                  .modelList = "pgu.normDist",
-                                 .modelParameter = "tbl_df"
+                                 .modelParameter = "tbl_df",
+
+                                 finalize = function(){
+                                   print("Instance of pgu.model removed from heap")
+                                 } #function
                                ),
                               ##################
                               # accessor methods
@@ -71,12 +75,6 @@ pgu.model <- R6::R6Class("pgu.model",
                                    self$resetModel(data)
                                  }, #function
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.model` is removed from heap.
-                                 finalize = function(){
-                                   print("Instance of pgu.model removed from heap")
-                                 }, #function
                                  ############################
                                  # print instance variables #
                                  ############################
