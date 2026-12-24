@@ -48,7 +48,6 @@ intercept, pIntercept, slope, pSlope.
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.regressor-new}{\code{pgu.regressor$new()}}
-\item \href{#method-pgu.regressor-finalize}{\code{pgu.regressor$finalize()}}
 \item \href{#method-pgu.regressor-print}{\code{pgu.regressor$print()}}
 \item \href{#method-pgu.regressor-resetRegressor}{\code{pgu.regressor$resetRegressor()}}
 \item \href{#method-pgu.regressor-resetDiagonal}{\code{pgu.regressor$resetDiagonal()}}
@@ -91,17 +90,6 @@ Creates and returns a new `pgu.regressor` object.
 A new `pgu.regressor` object.
 (pguIMP::pgu.regressor)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.regressor-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.regressor-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates if instance of `pgu.regressor` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.regressor$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.regressor-print"></a>}}

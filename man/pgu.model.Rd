@@ -32,7 +32,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.model-new}{\code{pgu.model$new()}}
-\item \href{#method-pgu.model-finalize}{\code{pgu.model$finalize()}}
 \item \href{#method-pgu.model-print}{\code{pgu.model$print()}}
 \item \href{#method-pgu.model-resetModelParameter}{\code{pgu.model$resetModelParameter()}}
 \item \href{#method-pgu.model-resetModelList}{\code{pgu.model$resetModelList()}}
@@ -80,17 +79,6 @@ Creates and returns a new `pgu.model` object.
 A new `pgu.model` object.
 (pguIMP::pgu.model)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.model-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.model-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.model` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.model$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.model-print"></a>}}

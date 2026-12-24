@@ -102,7 +102,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.normDist-new}{\code{pgu.normDist$new()}}
-\item \href{#method-pgu.normDist-finalize}{\code{pgu.normDist$finalize()}}
 \item \href{#method-pgu.normDist-print}{\code{pgu.normDist$print()}}
 \item \href{#method-pgu.normDist-resetNormDist}{\code{pgu.normDist$resetNormDist()}}
 \item \href{#method-pgu.normDist-resetFail}{\code{pgu.normDist$resetFail()}}
@@ -146,17 +145,6 @@ Creates and returns a new `pgu.normDist` object.
 A new `pgu.normDist` object.
 (pguIMP::pgu.normDist)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.normDist-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.normDist-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.normDist` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.normDist$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.normDist-print"></a>}}

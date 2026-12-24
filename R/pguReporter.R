@@ -29,7 +29,14 @@ pgu.reporter <- R6::R6Class("pgu.reporter",
                             # instance variables
                             ####################
                             private = list(
-                              .filename = "character"
+                              .filename = "character",
+
+                              #' @description
+                              #' Clears the heap and
+                              #' indicates that instance of `pgu.reporter` is removed from heap.
+                              finalize = function() {
+                                print("Instance of pgu.reporter removed from heap")
+                              } #function
                             ),
                             ##################
                             # accessor methods
@@ -63,12 +70,6 @@ pgu.reporter <- R6::R6Class("pgu.reporter",
                               initialize = function(name = "character"){
                                 self$setFilename <- name
                               },#function
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates that instance of `pgu.reporter` is removed from heap.
-                              finalize = function() {
-                                print("Instance of pgu.reporter removed from heap")
-                              }, #function
                               ##########################
                               # print instance variables
                               ##########################

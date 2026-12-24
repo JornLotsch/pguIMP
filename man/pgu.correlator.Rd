@@ -77,7 +77,6 @@ intercept, pIntercept, slope, pSlope.
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.correlator-new}{\code{pgu.correlator$new()}}
-\item \href{#method-pgu.correlator-finalize}{\code{pgu.correlator$finalize()}}
 \item \href{#method-pgu.correlator-print}{\code{pgu.correlator$print()}}
 \item \href{#method-pgu.correlator-resetCorrelator}{\code{pgu.correlator$resetCorrelator()}}
 \item \href{#method-pgu.correlator-resetMatrix}{\code{pgu.correlator$resetMatrix()}}
@@ -118,17 +117,6 @@ Creates and returns a new `pgu.correlator` object.
 A new `pgu.correlator` object.
 (pguIMP::pgu.correlator)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.correlator-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.correlator-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates if instance of `pgu.correlator` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.correlator$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.correlator-print"></a>}}

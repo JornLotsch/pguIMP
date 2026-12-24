@@ -40,7 +40,14 @@ pgu.correlator <- R6::R6Class("pgu.correlator",
                                  .pSpearman = "matrix",
                                  .abscissa = "character",
                                  .ordinate = "character",
-                                 .test = "htest"
+                                 .test = "htest",
+
+                                 #' @description
+                                 #' Clears the heap and
+                                 #' indicates if instance of `pgu.correlator` is removed from heap.
+                                 finalize = function(){
+                                   print("Instance of pgu.correlator removed from heap")
+                                 }
                                ),
                               ##################
                               # accessor methods
@@ -155,12 +162,6 @@ pgu.correlator <- R6::R6Class("pgu.correlator",
                                                             values <- c(NA))
                                    }
                                    self$resetCorrelator(data)
-                                 },
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates if instance of `pgu.correlator` is removed from heap.
-                                 finalize = function(){
-                                   print("Instance of pgu.correlator removed from heap")
                                  },
                                  ##########################
                                  # print instance variables

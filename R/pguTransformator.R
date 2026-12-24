@@ -28,7 +28,14 @@ pgu.transformator <- R6::R6Class("pgu.transformator",
                               ####################
                                private = list(
                                  .trafoAlphabet = "character",
-                                 .trafoParameter = "tbl_df"
+                                 .trafoParameter = "tbl_df",
+
+                                 #' @description
+                                 #' Clears the heap and
+                                 #' indicates that instance of `pgu.transformator` is removed from heap.
+                                 finalize = function(){
+                                   print("Instance of pgu.transformator removed from heap")
+                                 }
                                ),
                               ##################
                               # accessor methods
@@ -67,12 +74,6 @@ pgu.transformator <- R6::R6Class("pgu.transformator",
                                    self$resetTrafoParameter(data_df)
                                  }, #function
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.transformator` is removed from heap.
-                                 finalize = function(){
-                                   print("Instance of pgu.transformator removed from heap")
-                                 },
                                  ##########################
                                  # print instance variables
                                  ##########################

@@ -66,7 +66,14 @@ pgu.normDist <- R6::R6Class("pgu.normDist",
                                  .p.kolmogorow = "numeric",
                                  # Anderson Darling test
                                  .a.anderson = "numeric",
-                                 .p.anderson = "numeric"
+                                 .p.anderson = "numeric",
+
+                                 #' @description
+                                 #' Clears the heap and
+                                 #' indicates that instance of `pgu.normDist` is removed from heap.
+                                 finalize = function(){
+                                   print("Instance of pgu.normDist removed from heap")
+                                 }
                                ),
                               ##################
                               # accessor methods
@@ -237,12 +244,6 @@ pgu.normDist <- R6::R6Class("pgu.normDist",
                                    self$resetNormDist(data)
                                  }, #function
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.normDist` is removed from heap.
-                                 finalize = function(){
-                                   print("Instance of pgu.normDist removed from heap")
-                                 },
                                  ##########################
                                  # print instance variables
                                  ##########################

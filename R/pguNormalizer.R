@@ -32,7 +32,14 @@ pgu.normalizer <- R6::R6Class("pgu.normalizer",
                                 .normAgentAlphabet = "character",
                                 .normAgent = "factor",
                                 .features = "character",
-                                .normParameter = "tbl_df"
+                                .normParameter = "tbl_df",
+
+                                #' @description
+                                #' Clears the heap and
+                                #' indicates that instance of `pgu.normalizer` is removed from heap.
+                                finalize = function(){
+                                  print("Instance of pgu.normalizer removed from heap")
+                                } #function
                               ),
                               ##################
                               # accessor methods
@@ -94,13 +101,6 @@ pgu.normalizer <- R6::R6Class("pgu.normalizer",
                                   }
                                   private$.normAgentAlphabet <-c("none", "min-max", "mean", "z-score")
                                   self$setNormAgent <- "none"
-                                }, #function
-
-                                #' @description
-                                #' Clears the heap and
-                                #' indicates that instance of `pgu.normalizer` is removed from heap.
-                                finalize = function(){
-                                  print("Instance of pgu.normalizer removed from heap")
                                 }, #function
 
                                 ##########################

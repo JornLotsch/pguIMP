@@ -29,7 +29,6 @@ Sebastian Malkusch
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-pgu.transformator-new}{\code{pgu.transformator$new()}}
-\item \href{#method-pgu.transformator-finalize}{\code{pgu.transformator$finalize()}}
 \item \href{#method-pgu.transformator-print}{\code{pgu.transformator$print()}}
 \item \href{#method-pgu.transformator-resetTrafoParameter}{\code{pgu.transformator$resetTrafoParameter()}}
 \item \href{#method-pgu.transformator-trafoType}{\code{pgu.transformator$trafoType()}}
@@ -101,17 +100,6 @@ Creates and returns a new `pgu.transformator` object.
 A new `pgu.transformator` object.
 (pguIMP::pgu.transformator)
 }
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-pgu.transformator-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-pgu.transformator-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Clears the heap and
-indicates that instance of `pgu.transformator` is removed from heap.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{pgu.transformator$finalize()}\if{html}{\out{</div>}}
-}
-
 }
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-pgu.transformator-print"></a>}}
