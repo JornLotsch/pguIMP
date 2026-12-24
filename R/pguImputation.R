@@ -63,9 +63,6 @@ pgu.imputation <- R6::R6Class("pgu.imputation",
                                  .amv = "ANY",
                                  .success = "logical",
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.imputation` is removed from heap.
                                  finalize = function(){
                                    print("Instance of pgu.imputation removed from heap")
                                  }#function

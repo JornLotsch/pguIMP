@@ -42,9 +42,6 @@ pgu.correlator <- R6::R6Class("pgu.correlator",
                                  .ordinate = "character",
                                  .test = "htest",
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates if instance of `pgu.correlator` is removed from heap.
                                  finalize = function(){
                                    print("Instance of pgu.correlator removed from heap")
                                  }

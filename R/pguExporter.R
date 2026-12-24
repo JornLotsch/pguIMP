@@ -28,9 +28,6 @@ pgu.exporter <- R6::R6Class("pgu.exporter",
                               .suffix = "factor",
                               .suffixAlphabet  = "character",
 
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates if instance of `pgu.exporter` is removed from heap.
                               finalize = function() {
                                 print("Instance of pgu.exporter removed from heap")
                               }

@@ -35,9 +35,6 @@ pgu.missingsCharacterizer <- R6::R6Class("pgu.missingsCharacterizer",
                                            .featureAgent = "factor",
                                            .missingsCharacteristics_df = "tbl_df",
 
-                                           #' @description
-                                           #' Clears the heap and
-                                           #' indicates if instance of `pgu.missingsCharacterizer` is removed from heap.
                                            finalize = function(){
                                              print("Instance of pgu.missingsCharacterizer removed from heap")
                                            }

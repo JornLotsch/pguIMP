@@ -31,9 +31,6 @@ pgu.status <- R6::R6Class("pgu.status",
                           .processAlphabet = "character",
                           .processStatus = "logical",
 
-                          #' @description
-                          #' Clears the heap and
-                          #' indicates if instance of `pgu.status` is removed from heap.
                           finalize = function() {
                             print("Instance of pgu.status removed from heap")
                           }

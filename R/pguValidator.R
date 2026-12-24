@@ -44,9 +44,6 @@ pgu.validator <- R6::R6Class("pgu.validator",
                                .features = "character",
                                .seed = "integer",
 
-                               #' @description
-                               #' Clears the heap and
-                               #' indicates that instance of `pgu.validator` is removed from heap.
                                finalize = function(){
                                  print("Instance of pgu.validator removed from heap")
                                }

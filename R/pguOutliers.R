@@ -57,9 +57,6 @@ pgu.outliers <- R6::R6Class("pgu.outliers",
                               .cutoff = "numeric",
                               .seed = "integer",
 
-                              #' @description
-                              #' Clears the heap and
-                              #' indicates that instance of `pgu.outliers` is removed from heap.
                               finalize = function(){
                                 print("Instance of pgu.outliers removed from heap")
                               } #function

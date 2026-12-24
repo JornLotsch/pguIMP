@@ -68,9 +68,6 @@ pgu.normDist <- R6::R6Class("pgu.normDist",
                                  .a.anderson = "numeric",
                                  .p.anderson = "numeric",
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.normDist` is removed from heap.
                                  finalize = function(){
                                    print("Instance of pgu.normDist removed from heap")
                                  }

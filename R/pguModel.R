@@ -34,9 +34,6 @@ pgu.model <- R6::R6Class("pgu.model",
                                  .modelList = "pgu.normDist",
                                  .modelParameter = "tbl_df",
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.model` is removed from heap.
                                  finalize = function(){
                                    print("Instance of pgu.model removed from heap")
                                  } #function

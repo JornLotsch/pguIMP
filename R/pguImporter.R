@@ -27,9 +27,6 @@ pgu.importer <- R6::R6Class("pgu.importer",
                                 private = list(
                                   .suffixes = "character",
 
-                                  #' @description
-                                  #' Clears the heap and
-                                  #' indicates that instance of `pgu.importer` is removed from heap.
                                   finalize = function(){
                                     print("Instance of pgu.importer removed from heap")
                                   } #function

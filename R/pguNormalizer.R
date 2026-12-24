@@ -34,9 +34,6 @@ pgu.normalizer <- R6::R6Class("pgu.normalizer",
                                 .features = "character",
                                 .normParameter = "tbl_df",
 
-                                #' @description
-                                #' Clears the heap and
-                                #' indicates that instance of `pgu.normalizer` is removed from heap.
                                 finalize = function(){
                                   print("Instance of pgu.normalizer removed from heap")
                                 } #function

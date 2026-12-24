@@ -35,9 +35,6 @@ pgu.optimizer <- R6::R6Class("pgu.optimizer",
                                 .optParameter = "tbl_df",
                                 .optTypes = "tbl_df",
 
-                                #' @description
-                                #' Clears the heap and
-                                #' indicates that instance of `pgu.optimizer` is removed from heap.
                                 finalize = function(){
                                   print("Instance of pgu.optimizer removed from heap")
                                 } #function

@@ -30,9 +30,6 @@ pgu.transformator <- R6::R6Class("pgu.transformator",
                                  .trafoAlphabet = "character",
                                  .trafoParameter = "tbl_df",
 
-                                 #' @description
-                                 #' Clears the heap and
-                                 #' indicates that instance of `pgu.transformator` is removed from heap.
                                  finalize = function(){
                                    print("Instance of pgu.transformator removed from heap")
                                  }
